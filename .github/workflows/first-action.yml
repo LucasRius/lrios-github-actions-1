@@ -7,5 +7,9 @@ jobs:
     steps:
       - name: Print jovem
         run: echo "Ola jovem"
+      - name: Varios runs
+        run: |
+            echo "Linha 1"
+            echo "Linha 2"
       - name: Print mahalo
         run: echo "radios otarios"
