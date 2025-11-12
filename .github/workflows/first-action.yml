@@ -1,0 +1,11 @@
+name: Primeiro Trabalho
+
+on: workflow_dispatch
+jobs:
+  primeiro-job:
+    run-on: ubuntu-latest
+    steps:
+      - name: Print jovem
+        run: echo "Ola jovem"
+      - name: Print mahalo
+        run: echo "radios otarios"
